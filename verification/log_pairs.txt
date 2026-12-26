@@ -1,0 +1,7 @@
+Python 3.12.14 (main, Sep 24 2026, 17:57:31) [MSC v.1944 64 bit (AMD64)] python-flint 0.9.0
+>>> pair_test
+polynomial signs, degree and identities OK
+5000 interpolation checks and 10000 root comparisons OK
+>>> pair_bound 200
+x,L <= 200 g > 0 small 141762914 j 141775312 past sieve 2427968 integer roots 0 no solution
+Completed pairs

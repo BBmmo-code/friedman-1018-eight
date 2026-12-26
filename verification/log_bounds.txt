@@ -1,0 +1,38 @@
+Python 3.12.14 (main, Sep 24 2026, 17:57:31) [MSC v.1944 64 bit (AMD64)] python-flint 0.9.0
+>>> GridBound 10000
+g>a tested 49788956 quadratics past modular screen 23739091
+g<e<a tested 50025024 triples 10448495 ratios 63987
+no solution in either strict branch through g=10000
+>>> exact_upper 300
+bound a 300 all, sieve, square, g, e and n, valid: [4049775002, 18128, 0, 0, 0, 0]
+>>> rows_nbound 100
+2 <= N <= 25 {'ratios': 399, 'quadratics': 539635, 'reconstructions': 17, 'roots': 0}
+2 <= N <= 50 {'ratios': 1245, 'quadratics': 5703652, 'reconstructions': 31, 'roots': 0}
+2 <= N <= 75 {'ratios': 2027, 'quadratics': 24064710, 'reconstructions': 40, 'roots': 0}
+2 <= N <= 100 {'ratios': 4039, 'quadratics': 68029866, 'reconstructions': 47, 'roots': 0}
+>>> rows_beta 150
+1 <= beta <= 10 {'intervals': 950, 'pairs': 626, 'triples': 0, 'ratios': 0, 'roots': 0}
+1 <= beta <= 20 {'intervals': 5414, 'pairs': 19382, 'triples': 3, 'ratios': 0, 'roots': 0}
+1 <= beta <= 30 {'intervals': 15974, 'pairs': 90775, 'triples': 17, 'ratios': 0, 'roots': 0}
+1 <= beta <= 40 {'intervals': 35190, 'pairs': 240600, 'triples': 26, 'ratios': 0, 'roots': 0}
+1 <= beta <= 50 {'intervals': 65522, 'pairs': 501871, 'triples': 51, 'ratios': 0, 'roots': 0}
+1 <= beta <= 60 {'intervals': 109346, 'pairs': 901659, 'triples': 96, 'ratios': 0, 'roots': 0}
+1 <= beta <= 70 {'intervals': 168906, 'pairs': 1465884, 'triples': 145, 'ratios': 0, 'roots': 0}
+1 <= beta <= 80 {'intervals': 247112, 'pairs': 2197415, 'triples': 204, 'ratios': 0, 'roots': 0}
+1 <= beta <= 90 {'intervals': 345466, 'pairs': 3150901, 'triples': 264, 'ratios': 0, 'roots': 0}
+1 <= beta <= 100 {'intervals': 466584, 'pairs': 4356742, 'triples': 336, 'ratios': 0, 'roots': 0}
+1 <= beta <= 110 {'intervals': 612526, 'pairs': 5843097, 'triples': 437, 'ratios': 0, 'roots': 0}
+1 <= beta <= 120 {'intervals': 786704, 'pairs': 7610601, 'triples': 576, 'ratios': 0, 'roots': 0}
+1 <= beta <= 130 {'intervals': 989784, 'pairs': 9731935, 'triples': 709, 'ratios': 0, 'roots': 0}
+1 <= beta <= 140 {'intervals': 1224996, 'pairs': 12194518, 'triples': 845, 'ratios': 0, 'roots': 0}
+1 <= beta <= 150 {'intervals': 1494730, 'pairs': 15044206, 'triples': 1016, 'ratios': 0, 'roots': 0}
+>>> u2_sieve
+3 100000 4999905150 19575 no square with R>0
+4 100000 4999905150 23139 no square with R>0
+5 100000 4999905150 20144 no square with R>0
+6 100000 4999905150 30186 no square with R>0
+7 100000 4999905150 18799 no square with R>0
+8 100000 4999905150 22551 no square with R>0
+9 100000 4999905150 25439 no square with R>0
+10 100000 4999905150 22410 no square with R>0
+Completed bounds

@@ -1,0 +1,83 @@
+Python 3.12.14 (main, Sep 24 2026, 17:57:31) [MSC v.1944 64 bit (AMD64)] python-flint 0.9.0
+>>> factors_check
+All six polynomial checks passed.
+>>> factors_cert
+L > x^2 positive coefficient counts: 547 1058 103 931
+K < 2 comparison positive coefficient count: 27
+Integer form 1 counts: [2214, 2255, 2700, 2700]
+Integer form 2 counts: [2214, 2255, 2700, 2700]
+Determinant positive coefficient count: 2140
+Finite pairs: 5321030 integral F roots: 0
+>>> min_cell
+4851 triples, no square discriminant
+>>> n2_effective
+Boundary R positive, including both endpoints: 588 coefficients
+F1 1680 -1 OK
+F2 1680 1 OK
+F3 1680 -1 OK
+A1 1684 -1 OK
+A2 1684 1 OK
+A3 1684 -1 OK
+A4 992 -1 OK
+A5 1684 -1 OK
+A6 992 1 OK
+B1 1702 1 OK
+B2 1701 1 OK
+B3 1675 -1 OK
+B4 1438 -1 OK
+B5 1675 -1 OK
+All 14 tables verified.
+>>> b3_small_check
+2 201 3 OK
+3 201 3 OK
+4 201 3 OK
+5 201 3 OK
+6 201 3 OK
+7 201 3 OK
+8 201 3 OK
+9 201 4 OK
+10 201 4 OK
+11 201 4 OK
+12 201 4 OK
+13 201 4 OK
+14 212 4 OK
+15 242 4 OK
+16 274 4 OK
+17 308 4 OK
+18 344 4 OK
+19 382 4 OK
+20 422 4 OK
+21 464 4 OK
+22 508 5 OK
+23 554 5 OK
+24 602 4 OK
+verified 87 charts
+>>> n2_ceff
+C1 1673 1 (24, 16, 24) OK
+C2 1446 1 (24, 16, 24) OK
+C3 1676 1 (24, 16, 24) OK
+U1 1111 1 (24, 16, 24) OK
+U2 1365 -1 (24, 16, 24) OK
+U3 1365 1 (24, 16, 24) OK
+U4 1365 -1 (24, 16, 24) OK
+U5 1365 1 (24, 16, 24) OK
+T1 1644 -1 (24, 16, 24) OK
+T2 1644 1 (24, 16, 24) OK
+T3 1643 1 (24, 16, 24) OK
+D 1311 -1 (32, 26, 32) OK
+E 1372 -1 (32, 26, 32) OK
+All 13 tables verified.
+>>> b3_large_check
+M coverage [(Fraction(1, 1), Fraction(8, 1)), (Fraction(3, 1), Fraction(4, 1)), (Fraction(6, 1), Fraction(2, 1)), (Fraction(12, 1), Fraction(1, 1))]
+T coverage [(Fraction(1, 1), Fraction(128, 25)), (Fraction(9, 4), Fraction(512, 225)), (Fraction(81, 16), Fraction(2048, 2025)), (Fraction(8, 1), Fraction(1, 1))]
+M1 1815 OK
+M2 1815 OK
+M3 1815 OK
+M4 1815 OK
+T1 1860 OK
+T2 1860 OK
+T3 1860 OK
+T4 1860 OK
+T5 1860 OK
+verified 9 charts
+Completed middle
